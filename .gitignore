@@ -1,0 +1,27 @@
+# Data and model artifacts (never commit datasets or trained weights)
+data/
+artifacts/
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.npz
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
